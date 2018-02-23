@@ -56,3 +56,5 @@ The Icecast Load Balancer can redirect clients based on country, bandwidth and c
 * HTTP (302) redirect Support (iOS,SilverLight,HTML5)
 * XML output support
 * JSON output support
+* M3U output support
+* SMIL output support
